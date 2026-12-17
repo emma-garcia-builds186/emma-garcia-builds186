@@ -16,3 +16,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+The retry path reads better once the second attempt logs the same request id as the first.
+Both attempts line up that way, and the pair stops looking like two unrelated calls.
