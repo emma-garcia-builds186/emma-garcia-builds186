@@ -1,3 +1,5 @@
+
+An empty string and a missing value reach the same branch here. They probably should not, since one is a decision and the other is an omission.
 ## Hi there 👋
 
 <!--
